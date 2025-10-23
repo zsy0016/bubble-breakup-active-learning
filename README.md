@@ -8,7 +8,7 @@ Please also install the [jupyter notebook](https://jupyter.org/install) environm
 
 This active learning loop encompasses bubble breakup experiments, CNN image processing, RF modelling, and ensemble variance sampling. This GitHub repo presents the application of Mask R-CNN model for automatic extraction of bubble size statistics from videos, as well as the cross-validation and experimental point sampling using RF.
 
-[**cnn.ipynb**](https://github.com/zsy0016/bubble-breakup-active-learning/blob/master/cnn.ipynb)  
+[**cnn.ipynb**](https://github.com/zsy0016/bubble-breakup-active-learning/blob/main/cnn.ipynb)  
 This notebook includes codes for processing videos of bubble breakup in the pore-throat microchannel  
 Put [trained model weights](https://www.dropbox.com/scl/fi/uid83ucj3ezd4irejarra/maskrcnn_resnet50.ckpt?rlkey=3x2ov4q7dumj97928a2qyva11&e=1&dl=0) under the `ckpt` folder  
 This code is mainly composed of three parts as below with used techniques noted
@@ -25,7 +25,7 @@ This code is mainly composed of three parts as below with used techniques noted
     - Classifying bubbles to upstream and downstream
     - Volume equivalent diameter calculation and collection
 
-[**rf.ipynb**](https://github.com/zsy0016/bubble-breakup-active-learning/blob/master/rf.ipynb)  
+[**rf.ipynb**](https://github.com/zsy0016/bubble-breakup-active-learning/blob/main/rf.ipynb)  
 This notebook includes codes for modeling bubble behaviors in the pore-throat microchannel using RF and ensemble variance sampling for efficient experimental exploration  
 Steps of this code can be listed one-by-one as below:
 - Initial dataset sampling by generalized subset design
