@@ -1,0 +1,1 @@
+Please download [trained Mask R-CNN weights](https://www.dropbox.com/scl/fi/uid83ucj3ezd4irejarra/maskrcnn_resnet50.ckpt?rlkey=3x2ov4q7dumj97928a2qyva11&e=1&dl=0) and put it here.
